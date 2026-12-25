@@ -1,5 +1,6 @@
 import logo from "../../assets/vantix_header.png";
 import styles from "./CTAFooter.module.css";
+import { SHOW_WHATSAPP } from "../../config";
 
 // Iconos SVG inline - No requieren instalación
 const FacebookIcon = () => (
@@ -53,15 +54,17 @@ function CTAFooter() {
             <span>info@vantix.lat</span>
           </a>
           
-          <a 
-            href="https://wa.me/50369578712"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.socialLink}
-          >
-            <WhatsAppIcon />
-            <span>+503 6957 8712</span>
-          </a>
+          {SHOW_WHATSAPP && (
+            <a
+              href="https://wa.me/50369578712"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.socialLink}
+            >
+              <WhatsAppIcon />
+              <span>+503 6957 8712</span>
+            </a>
+          )}
         </div>
 
         <br />

@@ -7,6 +7,7 @@ import WhyVantix from "../components/WhyVantix/WhyVantix";
 import CTAFooter from "../components/CTAFooter/CTAFooter";
 import WhatsAppButton from "../components/WhatsAppButton/WhatsAppButton";
 import Anuncio from "../components/Anuncio/Anuncio";
+import { SHOW_WHATSAPP } from "../config";
 
 function Home() {
   return (
@@ -18,7 +19,7 @@ function Home() {
       <Company />
       <WhyVantix />
       <CTAFooter />
-      <WhatsAppButton />
+      {SHOW_WHATSAPP && <WhatsAppButton />}
     </>
   );
 }
